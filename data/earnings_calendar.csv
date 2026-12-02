@@ -1,6 +1,6 @@
 result_date,company_name,name_norm,symbol,meeting_type,source,sector,is_fo,is_nifty50,is_nifty_next50,is_banknifty,market_cap_tier,importance_score,updated_at
-2026-12-03,J.K.Shah Commerce Education Limited,J K SHAH COMMERCE EDUCATION,JKSHAH,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-01T19:45:29.980643+00:00
-2026-12-05,Latteys Industries Limited,LATTEYS INDUSTRIES,LATTEYS,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-01T19:45:29.980643+00:00
-2026-12-05,R&B Denims Limited,R B DENIMS,RNBDENIMS,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-01T19:45:29.980643+00:00
-2027-01-16,The India Cements Limited,THE INDIA CEMENTS,INDIACEM,Financial Results/Other business matters,nse_official_file,Cement,True,False,False,False,mid,25,2026-12-01T19:45:29.980643+00:00
-2027-01-18,UltraTech Cement Limited,ULTRATECH CEMENT,ULTRACEMCO,Financial Results,nse_official_file,Cement,True,True,False,False,large,75,2026-12-01T19:45:29.980643+00:00
+2026-12-03,J.K.Shah Commerce Education Limited,J K SHAH COMMERCE EDUCATION,JKSHAH,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-02T08:26:05.289917+00:00
+2026-12-05,Latteys Industries Limited,LATTEYS INDUSTRIES,LATTEYS,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-02T08:26:05.289917+00:00
+2026-12-05,R&B Denims Limited,R B DENIMS,RNBDENIMS,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-02T08:26:05.289917+00:00
+2027-01-16,The India Cements Limited,THE INDIA CEMENTS,INDIACEM,Financial Results/Other business matters,nse_official_file,Cement,True,False,False,False,mid,25,2026-12-02T08:26:05.289917+00:00
+2027-01-18,UltraTech Cement Limited,ULTRATECH CEMENT,ULTRACEMCO,Financial Results,nse_official_file,Cement,True,True,False,False,large,75,2026-12-02T08:26:05.289917+00:00
