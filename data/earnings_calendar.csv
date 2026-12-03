@@ -1,7 +1,13 @@
 result_date,company_name,name_norm,symbol,meeting_type,source,sector,is_fo,is_nifty50,is_nifty_next50,is_banknifty,market_cap_tier,importance_score,updated_at
 2026-12-02,Heads UP Ventures Limited,HEADS UP VENTURES,HEADSUP,Financial Results,nse_official_file,,False,False,False,False,,0,2026-12-02T11:53:21.029860+00:00
-2026-12-03,J.K.Shah Commerce Education Limited,J K SHAH COMMERCE EDUCATION,JKSHAH,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-03T00:53:38.773326+00:00
-2026-12-05,Latteys Industries Limited,LATTEYS INDUSTRIES,LATTEYS,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-03T00:53:38.773326+00:00
-2026-12-05,R&B Denims Limited,R B DENIMS,RNBDENIMS,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-03T00:53:38.773326+00:00
+2026-12-03,Alexander Stamps And Coin Ltd,ALEXANDER STAMPS AND COIN,ALEXANDER,Forthcoming Results,bse_official_file,nan,False,False,False,False,nan,0,2026-12-03T13:03:50.208708+00:00
+2026-12-03,J.K. Shah Commerce Education Ltd,J K SHAH COMMERCE EDUCATION,JKSHAH,Forthcoming Results,bse_official_file,nan,False,False,False,False,nan,0,2026-12-03T13:03:50.208708+00:00
+2026-12-05,Mitshi India Ltd,MITSHI INDIA,MITSHI,Forthcoming Results,bse_official_file,nan,False,False,False,False,nan,0,2026-12-03T13:03:50.208708+00:00
+2026-12-05,SM Auto Stamping Ltd,SM AUTO STAMPING,SMAUTO,Forthcoming Results,bse_official_file,nan,False,False,False,False,nan,0,2026-12-03T13:03:50.208708+00:00
+2026-12-05,Spicejet Ltd,SPICEJET,SPICEJET,Forthcoming Results,bse_official_file,nan,False,False,False,False,nan,0,2026-12-03T13:03:50.208708+00:00
+2026-12-05,Latteys Industries Limited,LATTEYS INDUSTRIES,LATTEYS,Financial Results,nse_official_file,,False,False,False,False,,0,2026-12-03T00:53:38.773326+00:00
+2026-12-05,R&B Denims Limited,R B DENIMS,RNBDENIMS,Financial Results,nse_official_file,,False,False,False,False,,0,2026-12-03T00:53:38.773326+00:00
+2027-01-16,India Cements Ltd,INDIA CEMENTS,INDIACEM,Forthcoming Results,bse_official_file,Cement,True,False,False,False,mid,25,2026-12-03T13:03:50.208708+00:00
 2027-01-16,The India Cements Limited,THE INDIA CEMENTS,INDIACEM,Financial Results/Other business matters,nse_official_file,Cement,True,False,False,False,mid,25,2026-12-03T00:53:38.773326+00:00
-2027-01-18,UltraTech Cement Limited,ULTRATECH CEMENT,ULTRACEMCO,Financial Results,nse_official_file,Cement,True,True,False,False,large,75,2026-12-03T00:53:38.773326+00:00
+2027-01-18,UltraTech Cement Ltd,ULTRATECH CEMENT,ULTRACEMCO,Forthcoming Results,bse_official_file,Cement,True,True,False,False,large,75,2026-12-03T13:03:50.208708+00:00
+2027-01-28,Saint Gobain Sekurit India Ltd,SAINT GOBAIN SEKURIT INDIA,SEKURITIND,Forthcoming Results,bse_official_file,nan,False,False,False,False,nan,0,2026-12-03T13:03:50.208708+00:00
