@@ -1,4 +1,4 @@
 result_date,company_name,name_norm,symbol,meeting_type,source,sector,is_fo,is_nifty50,is_nifty_next50,is_banknifty,market_cap_tier,importance_score,updated_at
-2027-01-16,The India Cements Limited,THE INDIA CEMENTS,INDIACEM,Financial Results/Other business matters,nse_official_file,Cement,True,False,False,False,mid,25,2026-12-12T06:38:17.747474+00:00
-2027-01-18,UltraTech Cement Limited,ULTRATECH CEMENT,ULTRACEMCO,Financial Results,nse_official_file,Cement,True,True,False,False,large,75,2026-12-12T06:38:17.747474+00:00
-2027-01-22,Coforge Limited,COFORGE,COFORGE,Financial Results,nse_official_file,Information Technology,True,False,False,False,mid,25,2026-12-12T06:38:17.747474+00:00
+2027-01-16,The India Cements Limited,THE INDIA CEMENTS,INDIACEM,Financial Results/Other business matters,nse_official_file,Cement,True,False,False,False,mid,25,2026-12-12T17:07:30.552453+00:00
+2027-01-18,UltraTech Cement Limited,ULTRATECH CEMENT,ULTRACEMCO,Financial Results,nse_official_file,Cement,True,True,False,False,large,75,2026-12-12T17:07:30.552453+00:00
+2027-01-22,Coforge Limited,COFORGE,COFORGE,Financial Results,nse_official_file,Information Technology,True,False,False,False,mid,25,2026-12-12T17:07:30.552453+00:00
