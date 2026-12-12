@@ -1,6 +1,10 @@
 result_date,company_name,name_norm,symbol,meeting_type,source,sector,is_fo,is_nifty50,is_nifty_next50,is_banknifty,market_cap_tier,importance_score,updated_at
-2026-12-10,Osia Hyper Retail Limited,OSIA HYPER RETAIL,OSIAHYPER,Financial Results,nse_official_file,,False,False,False,False,,0,2026-12-10T17:07:24.823755+00:00
-2026-12-10,Vikas Lifecare Limited,VIKAS LIFECARE,VIKASLIFE,Financial Results/Other business matters,nse_official_file,,False,False,False,False,,0,2026-12-10T17:07:24.823755+00:00
+2026-12-12,Union Quality Plastics Ltd,UNION QUALITY PLASTICS,UNQTYMI,Forthcoming Results,bse_official_file,nan,False,False,False,False,nan,0,2026-12-12T03:55:37.921337+00:00
+2026-12-13,Desi Farms India Ltd,DESI FARMS INDIA,DESIFARMS,Forthcoming Results,bse_official_file,nan,False,False,False,False,nan,0,2026-12-12T03:55:37.921337+00:00
+2026-12-15,Ikoma Technologies Ltd,IKOMA TECHNOLOGIES,IKOMA,Forthcoming Results,bse_official_file,nan,False,False,False,False,nan,0,2026-12-12T03:55:37.921337+00:00
+2026-12-17,Dipna Pharmachem Ltd,DIPNA PHARMACHEM,DPL,Forthcoming Results,bse_official_file,nan,False,False,False,False,nan,0,2026-12-12T03:55:37.921337+00:00
+2027-01-16,India Cements Ltd,INDIA CEMENTS,INDIACEM,Forthcoming Results,bse_official_file,Cement,True,False,False,False,mid,25,2026-12-12T03:55:37.921337+00:00
 2027-01-16,The India Cements Limited,THE INDIA CEMENTS,INDIACEM,Financial Results/Other business matters,nse_official_file,Cement,True,False,False,False,mid,25,2026-12-11T18:32:40.132161+00:00
-2027-01-18,UltraTech Cement Limited,ULTRATECH CEMENT,ULTRACEMCO,Financial Results,nse_official_file,Cement,True,True,False,False,large,75,2026-12-11T18:32:40.132161+00:00
-2027-01-22,Coforge Limited,COFORGE,COFORGE,Financial Results,nse_official_file,Information Technology,True,False,False,False,mid,25,2026-12-11T18:32:40.132161+00:00
+2027-01-18,UltraTech Cement Ltd,ULTRATECH CEMENT,ULTRACEMCO,Forthcoming Results,bse_official_file,Cement,True,True,False,False,large,75,2026-12-12T03:55:37.921337+00:00
+2027-01-22,Coforge Ltd,COFORGE,COFORGE,Forthcoming Results,bse_official_file,Information Technology,True,False,False,False,mid,25,2026-12-12T03:55:37.921337+00:00
+2027-01-28,Saint Gobain Sekurit India Ltd,SAINT GOBAIN SEKURIT INDIA,SEKURITIND,Forthcoming Results,bse_official_file,nan,False,False,False,False,nan,0,2026-12-12T03:55:37.921337+00:00
