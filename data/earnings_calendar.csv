@@ -1,15 +1,15 @@
 result_date,company_name,name_norm,symbol,meeting_type,source,sector,is_fo,is_nifty50,is_nifty_next50,is_banknifty,market_cap_tier,importance_score,updated_at
-2026-12-18,Ansal Properties & Infrastructure Limited,ANSAL PROPERTIES INFRASTRUCTURE,ANSALAPI,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-18T16:35:22.195827+00:00
-2026-12-19,Nagarjuna Fertilizers and Chemicals Limited,NAGARJUNA FERTILIZERS AND CHEMICALS,NAGAFERT,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-18T16:35:22.195827+00:00
-2026-12-21,Travelstack Tech Limited,TRAVELSTACK TECH,TRAVELPLUS,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-18T16:35:22.195827+00:00
-2026-12-23,Ansal Properties & Infrastructure Limited,ANSAL PROPERTIES INFRASTRUCTURE,ANSALAPI,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-18T16:35:22.195827+00:00
-2026-12-23,Integris Medtech Limited,INTEGRIS MEDTECH,INTEGRIS,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-18T16:35:22.195827+00:00
-2026-12-23,Swara Baby Products Limited,SWARA BABY PRODUCTS,SWARA,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-18T16:35:22.195827+00:00
-2026-12-24,Matangi Rubber Limited,MATANGI RUBBER,MATANGI,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-18T16:35:22.195827+00:00
-2027-01-13,Infosys Limited,INFOSYS,INFY,Financial Results,nse_official_file,Information Technology,True,True,False,False,large,75,2026-12-18T16:35:22.195827+00:00
-2027-01-16,The India Cements Limited,THE INDIA CEMENTS,INDIACEM,Financial Results/Other business matters,nse_official_file,Cement,True,False,False,False,mid,25,2026-12-18T16:35:22.195827+00:00
-2027-01-18,UltraTech Cement Limited,ULTRATECH CEMENT,ULTRACEMCO,Financial Results,nse_official_file,Cement,True,True,False,False,large,75,2026-12-18T16:35:22.195827+00:00
-2027-01-21,UTI Asset Management Company Limited,UTI ASSET MANAGEMENT,UTIAMC,Financial Results/Other business matters,nse_official_file,nan,False,False,False,False,nan,0,2026-12-18T16:35:22.195827+00:00
-2027-01-22,Coforge Limited,COFORGE,COFORGE,Financial Results,nse_official_file,Information Technology,True,False,False,False,mid,25,2026-12-18T16:35:22.195827+00:00
-2027-01-22,Mastek Limited,MASTEK,MASTEK,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-18T16:35:22.195827+00:00
-2027-02-03,Bosch Limited,BOSCH,BOSCHLTD,Financial Results/Other business matters,nse_official_file,Automobile,True,False,True,False,mid,50,2026-12-18T16:35:22.195827+00:00
+2026-12-18,Ansal Properties & Infrastructure Limited,ANSAL PROPERTIES INFRASTRUCTURE,ANSALAPI,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-18T18:13:12.034391+00:00
+2026-12-19,Nagarjuna Fertilizers and Chemicals Limited,NAGARJUNA FERTILIZERS AND CHEMICALS,NAGAFERT,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-18T18:13:12.034391+00:00
+2026-12-21,Travelstack Tech Limited,TRAVELSTACK TECH,TRAVELPLUS,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-18T18:13:12.034391+00:00
+2026-12-23,Ansal Properties & Infrastructure Limited,ANSAL PROPERTIES INFRASTRUCTURE,ANSALAPI,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-18T18:13:12.034391+00:00
+2026-12-23,Integris Medtech Limited,INTEGRIS MEDTECH,INTEGRIS,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-18T18:13:12.034391+00:00
+2026-12-23,Swara Baby Products Limited,SWARA BABY PRODUCTS,SWARA,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-18T18:13:12.034391+00:00
+2026-12-24,Matangi Rubber Limited,MATANGI RUBBER,MATANGI,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-18T18:13:12.034391+00:00
+2027-01-13,Infosys Limited,INFOSYS,INFY,Financial Results,nse_official_file,Information Technology,True,True,False,False,large,75,2026-12-18T18:13:12.034391+00:00
+2027-01-16,The India Cements Limited,THE INDIA CEMENTS,INDIACEM,Financial Results/Other business matters,nse_official_file,Cement,True,False,False,False,mid,25,2026-12-18T18:13:12.034391+00:00
+2027-01-18,UltraTech Cement Limited,ULTRATECH CEMENT,ULTRACEMCO,Financial Results,nse_official_file,Cement,True,True,False,False,large,75,2026-12-18T18:13:12.034391+00:00
+2027-01-21,UTI Asset Management Company Limited,UTI ASSET MANAGEMENT,UTIAMC,Financial Results/Other business matters,nse_official_file,nan,False,False,False,False,nan,0,2026-12-18T18:13:12.034391+00:00
+2027-01-22,Coforge Limited,COFORGE,COFORGE,Financial Results,nse_official_file,Information Technology,True,False,False,False,mid,25,2026-12-18T18:13:12.034391+00:00
+2027-01-22,Mastek Limited,MASTEK,MASTEK,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-18T18:13:12.034391+00:00
+2027-02-03,Bosch Limited,BOSCH,BOSCHLTD,Financial Results/Other business matters,nse_official_file,Automobile,True,False,True,False,mid,50,2026-12-18T18:13:12.034391+00:00
