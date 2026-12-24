@@ -2,43 +2,52 @@ result_date,company_name,name_norm,symbol,meeting_type,source,sector,is_fo,is_ni
 2026-12-23,Ansal Properties & Infrastructure Limited,ANSAL PROPERTIES INFRASTRUCTURE,ANSALAPI,Financial Results,nse_official_file,,False,False,False,False,,0,2026-12-23T19:39:12.273175+00:00
 2026-12-23,Integris Medtech Limited,INTEGRIS MEDTECH,INTEGRIS,Financial Results,nse_official_file,,False,False,False,False,,0,2026-12-23T19:39:12.273175+00:00
 2026-12-23,Swara Baby Products Limited,SWARA BABY PRODUCTS,SWARA,Financial Results,nse_official_file,,False,False,False,False,,0,2026-12-23T19:39:12.273175+00:00
-2026-12-24,Matangi Rubber Limited,MATANGI RUBBER,MATANGI,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-24T09:10:22.865086+00:00
-2026-12-25,BF Utilities Limited,BF UTILITIES,BFUTILITIE,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-24T09:10:22.865086+00:00
-2026-12-25,Mehta Hitech Industries Limited,MEHTA HITECH INDUSTRIES,MEHTAHITEC,Financial Results/Other business matters,nse_official_file,nan,False,False,False,False,nan,0,2026-12-24T09:10:22.865086+00:00
-2026-12-28,Vivimed Labs Limited,VIVIMED LABS,VIVIMEDLAB,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-24T09:10:22.865086+00:00
-2026-12-30,Milestone Gears Limited,MILESTONE GEARS,MILEGEARS,Financial Results/Other business matters,nse_official_file,nan,False,False,False,False,nan,0,2026-12-24T09:10:22.865086+00:00
-2027-01-07,Oravel Stays Limited,ORAVEL STAYS,PRISMOYO,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-24T09:10:22.865086+00:00
-2027-01-12,HCL Technologies Limited,HCL TECHNOLOGIES,HCLTECH,Financial Results/Dividend,nse_official_file,Information Technology,True,True,False,False,large,75,2026-12-24T09:10:22.865086+00:00
-2027-01-12,Tata Consultancy Services Limited,TATA CONSULTANCY SERVICES,TCS,Financial Results/Dividend,nse_official_file,Information Technology,True,True,False,False,large,75,2026-12-24T09:10:22.865086+00:00
-2027-01-12,GM Breweries Limited,GM BREWERIES,GMBREW,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-24T09:10:22.865086+00:00
-2027-01-13,Infosys Limited,INFOSYS,INFY,Financial Results,nse_official_file,Information Technology,True,True,False,False,large,75,2026-12-24T09:10:22.865086+00:00
-2027-01-13,ICICI Lombard General Insurance Company Limited,ICICI LOMBARD GENERAL INSURANCE,ICICIGI,Financial Results,nse_official_file,Financial Services,True,False,True,False,large,60,2026-12-24T09:10:22.865086+00:00
-2027-01-13,Tata Technologies Limited,TATA TECHNOLOGIES,TATATECH,Financial Results,nse_official_file,Information Technology,True,False,False,False,mid,25,2026-12-24T09:10:22.865086+00:00
-2027-01-13,ICICI Life Insurance Limited,ICICI LIFE INSURANCE,ICICILIFE,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-24T09:10:22.865086+00:00
-2027-01-16,Axis Bank Limited,AXIS BANK,AXISBANK,Financial Results,nse_official_file,Banking,True,True,False,True,large,95,2026-12-24T09:10:22.865086+00:00
-2027-01-16,HDFC Bank Limited,HDFC BANK,HDFCBANK,Financial Results,nse_official_file,Banking,True,True,False,True,large,95,2026-12-24T09:10:22.865086+00:00
-2027-01-16,ICICI Bank Limited,ICICI BANK,ICICIBANK,Financial Results,nse_official_file,Banking,True,True,False,True,large,95,2026-12-24T09:10:22.865086+00:00
-2027-01-16,The India Cements Limited,THE INDIA CEMENTS,INDIACEM,Financial Results/Other business matters,nse_official_file,Cement,True,False,False,False,mid,25,2026-12-24T09:10:22.865086+00:00
-2027-01-18,UltraTech Cement Limited,ULTRATECH CEMENT,ULTRACEMCO,Financial Results,nse_official_file,Cement,True,True,False,False,large,75,2026-12-24T09:10:22.865086+00:00
-2027-01-19,L&T Technology Services Limited,L T TECHNOLOGY SERVICES,LTTS,Financial Results,nse_official_file,Information Technology,True,False,True,False,mid,50,2026-12-24T09:10:22.865086+00:00
-2027-01-21,Dr. Reddy's Laboratories Limited,DR REDDY S LABORATORIES,DRREDDY,Financial Results,nse_official_file,Pharmaceuticals,True,True,False,False,large,75,2026-12-24T09:10:22.865086+00:00
-2027-01-21,Mankind Pharma Limited,MANKIND PHARMA,MANKIND,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-24T09:10:22.865086+00:00
-2027-01-21,UTI Asset Management Company Limited,UTI ASSET MANAGEMENT,UTIAMC,Financial Results/Other business matters,nse_official_file,nan,False,False,False,False,nan,0,2026-12-24T09:10:22.865086+00:00
-2027-01-22,Cipla Limited,CIPLA,CIPLA,Financial Results,nse_official_file,Pharmaceuticals,True,True,False,False,large,75,2026-12-24T09:10:22.865086+00:00
-2027-01-22,Coforge Limited,COFORGE,COFORGE,Financial Results,nse_official_file,Information Technology,True,False,False,False,mid,25,2026-12-24T09:10:22.865086+00:00
-2027-01-22,Mastek Limited,MASTEK,MASTEK,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-24T09:10:22.865086+00:00
-2027-01-23,IndusInd Bank Limited,INDUSIND BANK,INDUSINDBK,Financial Results,nse_official_file,Banking,True,False,False,True,large,55,2026-12-24T09:10:22.865086+00:00
-2027-01-25,Computer Age Management Services Limited,COMPUTER AGE MANAGEMENT SERVICES,CAMS,Financial Results/Dividend,nse_official_file,Financial Services,True,False,False,False,mid,25,2026-12-24T09:10:22.865086+00:00
-2027-01-28,Bikaji Foods International Limited,BIKAJI FOODS INTERNATIONAL,BIKAJI,Financial Results/Other business matters,nse_official_file,nan,False,False,False,False,nan,0,2026-12-24T09:10:22.865086+00:00
-2027-01-28,Mahindra Lifespace Developers Limited,MAHINDRA LIFESPACE DEVELOPERS,MAHLIFE,Financial Results/Other business matters,nse_official_file,nan,False,False,False,False,nan,0,2026-12-24T09:10:22.865086+00:00
-2027-01-28,Navin Fluorine International Limited,NAVIN FLUORINE INTERNATIONAL,NAVINFLUOR,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-24T09:10:22.865086+00:00
-2027-01-28,TTK Prestige Limited,TTK PRESTIGE,TTKPRESTIG,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-24T09:10:22.865086+00:00
-2027-01-29,Nestle India Limited,NESTLE INDIA,NESTLEIND,Financial Results,nse_official_file,Consumer Goods,True,True,False,False,large,75,2026-12-24T09:10:22.865086+00:00
-2027-01-29,Dabur India Limited,DABUR INDIA,DABUR,Financial Results,nse_official_file,Consumer Goods,True,False,True,False,mid,50,2026-12-24T09:10:22.865086+00:00
-2027-01-29,Bharat Bijlee Limited,BHARAT BIJLEE,BBL,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-24T09:10:22.865086+00:00
-2027-02-02,Mahindra & Mahindra Limited,MAHINDRA MAHINDRA,M&M,Financial Results/Other business matters,nse_official_file,Automobile,True,True,False,False,large,75,2026-12-24T09:10:22.865086+00:00
-2027-02-03,Bosch Limited,BOSCH,BOSCHLTD,Financial Results/Other business matters,nse_official_file,Automobile,True,False,True,False,mid,50,2026-12-24T09:10:22.865086+00:00
-2027-02-03,Fractal Analytics Limited,FRACTAL ANALYTICS,FRACTAL,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-24T09:10:22.865086+00:00
-2027-02-05,TV Today Network Limited,TV TODAY NETWORK,TVTODAY,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-24T09:10:22.865086+00:00
-2027-02-10,Mindteck (India) Limited,MINDTECK INDIA,MINDTECK,Financial Results/Other business matters,nse_official_file,nan,False,False,False,False,nan,0,2026-12-24T09:10:22.865086+00:00
-2027-02-12,Hindalco Industries Limited,HINDALCO INDUSTRIES,HINDALCO,Financial Results,nse_official_file,Metals & Mining,True,True,False,False,large,75,2026-12-24T09:10:22.865086+00:00
+2026-12-24,Matangi Rubber Limited,MATANGI RUBBER,MATANGI,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-24T17:30:47.128297+00:00
+2026-12-25,BF Utilities Limited,BF UTILITIES,BFUTILITIE,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-24T17:30:47.128297+00:00
+2026-12-25,Mehta Hitech Industries Limited,MEHTA HITECH INDUSTRIES,MEHTAHITEC,Financial Results/Other business matters,nse_official_file,nan,False,False,False,False,nan,0,2026-12-24T17:30:47.128297+00:00
+2026-12-28,Vivimed Labs Limited,VIVIMED LABS,VIVIMEDLAB,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-24T17:30:47.128297+00:00
+2026-12-30,Milestone Gears Limited,MILESTONE GEARS,MILEGEARS,Financial Results/Other business matters,nse_official_file,nan,False,False,False,False,nan,0,2026-12-24T17:30:47.128297+00:00
+2026-12-30,Ujin Pharma Limited,UJIN PHARMA,UJINPHARMA,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-24T17:30:47.128297+00:00
+2026-12-31,SRG Housing Finance Limited,SRG HOUSING FINANCE,SRGHFL,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-24T17:30:47.128297+00:00
+2027-01-07,Oravel Stays Limited,ORAVEL STAYS,PRISMOYO,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-24T17:30:47.128297+00:00
+2027-01-11,Canara Robeco Asset Management Company Limited,CANARA ROBECO ASSET MANAGEMENT,CRAMC,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-24T17:30:47.128297+00:00
+2027-01-12,HCL Technologies Limited,HCL TECHNOLOGIES,HCLTECH,Financial Results/Dividend,nse_official_file,Information Technology,True,True,False,False,large,75,2026-12-24T17:30:47.128297+00:00
+2027-01-12,Tata Consultancy Services Limited,TATA CONSULTANCY SERVICES,TCS,Financial Results/Dividend,nse_official_file,Information Technology,True,True,False,False,large,75,2026-12-24T17:30:47.128297+00:00
+2027-01-12,GM Breweries Limited,GM BREWERIES,GMBREW,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-24T17:30:47.128297+00:00
+2027-01-13,Infosys Limited,INFOSYS,INFY,Financial Results,nse_official_file,Information Technology,True,True,False,False,large,75,2026-12-24T17:30:47.128297+00:00
+2027-01-13,ICICI Lombard General Insurance Company Limited,ICICI LOMBARD GENERAL INSURANCE,ICICIGI,Financial Results,nse_official_file,Financial Services,True,False,True,False,large,60,2026-12-24T17:30:47.128297+00:00
+2027-01-13,Tata Technologies Limited,TATA TECHNOLOGIES,TATATECH,Financial Results,nse_official_file,Information Technology,True,False,False,False,mid,25,2026-12-24T17:30:47.128297+00:00
+2027-01-13,ICICI Life Insurance Limited,ICICI LIFE INSURANCE,ICICILIFE,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-24T17:30:47.128297+00:00
+2027-01-14,HDFC Asset Management Company Limited,HDFC ASSET MANAGEMENT,HDFCAMC,Financial Results,nse_official_file,Financial Services,True,False,True,False,large,60,2026-12-24T17:30:47.128297+00:00
+2027-01-14,CEAT Limited,CEAT,CEATLTD,Financial Results/Other business matters,nse_official_file,Automobile,True,False,False,False,mid,25,2026-12-24T17:30:47.128297+00:00
+2027-01-14,Angel One Limited,ANGEL ONE,ANGELONE,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-24T17:30:47.128297+00:00
+2027-01-16,Axis Bank Limited,AXIS BANK,AXISBANK,Financial Results,nse_official_file,Banking,True,True,False,True,large,95,2026-12-24T17:30:47.128297+00:00
+2027-01-16,HDFC Bank Limited,HDFC BANK,HDFCBANK,Financial Results,nse_official_file,Banking,True,True,False,True,large,95,2026-12-24T17:30:47.128297+00:00
+2027-01-16,ICICI Bank Limited,ICICI BANK,ICICIBANK,Financial Results,nse_official_file,Banking,True,True,False,True,large,95,2026-12-24T17:30:47.128297+00:00
+2027-01-16,The India Cements Limited,THE INDIA CEMENTS,INDIACEM,Financial Results/Other business matters,nse_official_file,Cement,True,False,False,False,mid,25,2026-12-24T17:30:47.128297+00:00
+2027-01-18,UltraTech Cement Limited,ULTRATECH CEMENT,ULTRACEMCO,Financial Results,nse_official_file,Cement,True,True,False,False,large,75,2026-12-24T17:30:47.128297+00:00
+2027-01-19,L&T Technology Services Limited,L T TECHNOLOGY SERVICES,LTTS,Financial Results,nse_official_file,Information Technology,True,False,True,False,mid,50,2026-12-24T17:30:47.128297+00:00
+2027-01-21,Dr. Reddy's Laboratories Limited,DR REDDY S LABORATORIES,DRREDDY,Financial Results,nse_official_file,Pharmaceuticals,True,True,False,False,large,75,2026-12-24T17:30:47.128297+00:00
+2027-01-21,Mankind Pharma Limited,MANKIND PHARMA,MANKIND,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-24T17:30:47.128297+00:00
+2027-01-21,UTI Asset Management Company Limited,UTI ASSET MANAGEMENT,UTIAMC,Financial Results/Other business matters,nse_official_file,nan,False,False,False,False,nan,0,2026-12-24T17:30:47.128297+00:00
+2027-01-22,Cipla Limited,CIPLA,CIPLA,Financial Results,nse_official_file,Pharmaceuticals,True,True,False,False,large,75,2026-12-24T17:30:47.128297+00:00
+2027-01-22,Coforge Limited,COFORGE,COFORGE,Financial Results,nse_official_file,Information Technology,True,False,False,False,mid,25,2026-12-24T17:30:47.128297+00:00
+2027-01-22,Mastek Limited,MASTEK,MASTEK,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-24T17:30:47.128297+00:00
+2027-01-23,Kotak Mahindra Bank Limited,KOTAK MAHINDRA BANK,KOTAKBANK,Financial Results,nse_official_file,Banking,True,True,False,True,large,95,2026-12-24T17:30:47.128297+00:00
+2027-01-23,IndusInd Bank Limited,INDUSIND BANK,INDUSINDBK,Financial Results,nse_official_file,Banking,True,False,False,True,large,55,2026-12-24T17:30:47.128297+00:00
+2027-01-25,Computer Age Management Services Limited,COMPUTER AGE MANAGEMENT SERVICES,CAMS,Financial Results/Dividend,nse_official_file,Financial Services,True,False,False,False,mid,25,2026-12-24T17:30:47.128297+00:00
+2027-01-27,Shree Digvijay Cement Co.Ltd,SHREE DIGVIJAY CEMENT,SHREDIGCEM,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-24T17:30:47.128297+00:00
+2027-01-28,Bikaji Foods International Limited,BIKAJI FOODS INTERNATIONAL,BIKAJI,Financial Results/Other business matters,nse_official_file,nan,False,False,False,False,nan,0,2026-12-24T17:30:47.128297+00:00
+2027-01-28,Mahindra Lifespace Developers Limited,MAHINDRA LIFESPACE DEVELOPERS,MAHLIFE,Financial Results/Other business matters,nse_official_file,nan,False,False,False,False,nan,0,2026-12-24T17:30:47.128297+00:00
+2027-01-28,Navin Fluorine International Limited,NAVIN FLUORINE INTERNATIONAL,NAVINFLUOR,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-24T17:30:47.128297+00:00
+2027-01-28,TTK Prestige Limited,TTK PRESTIGE,TTKPRESTIG,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-24T17:30:47.128297+00:00
+2027-01-29,Nestle India Limited,NESTLE INDIA,NESTLEIND,Financial Results,nse_official_file,Consumer Goods,True,True,False,False,large,75,2026-12-24T17:30:47.128297+00:00
+2027-01-29,Dabur India Limited,DABUR INDIA,DABUR,Financial Results,nse_official_file,Consumer Goods,True,False,True,False,mid,50,2026-12-24T17:30:47.128297+00:00
+2027-01-29,Bharat Bijlee Limited,BHARAT BIJLEE,BBL,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-24T17:30:47.128297+00:00
+2027-02-02,Mahindra & Mahindra Limited,MAHINDRA MAHINDRA,M&M,Financial Results/Other business matters,nse_official_file,Automobile,True,True,False,False,large,75,2026-12-24T17:30:47.128297+00:00
+2027-02-02,Dr. Lal Path Labs Ltd.,DR LAL PATH LABS,LALPATHLAB,Financial Results/Other business matters,nse_official_file,nan,False,False,False,False,nan,0,2026-12-24T17:30:47.128297+00:00
+2027-02-03,Bosch Limited,BOSCH,BOSCHLTD,Financial Results/Other business matters,nse_official_file,Automobile,True,False,True,False,mid,50,2026-12-24T17:30:47.128297+00:00
+2027-02-03,Fractal Analytics Limited,FRACTAL ANALYTICS,FRACTAL,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-24T17:30:47.128297+00:00
+2027-02-05,TV Today Network Limited,TV TODAY NETWORK,TVTODAY,Financial Results,nse_official_file,nan,False,False,False,False,nan,0,2026-12-24T17:30:47.128297+00:00
+2027-02-10,Mindteck (India) Limited,MINDTECK INDIA,MINDTECK,Financial Results/Other business matters,nse_official_file,nan,False,False,False,False,nan,0,2026-12-24T17:30:47.128297+00:00
+2027-02-12,Hindalco Industries Limited,HINDALCO INDUSTRIES,HINDALCO,Financial Results,nse_official_file,Metals & Mining,True,True,False,False,large,75,2026-12-24T17:30:47.128297+00:00
