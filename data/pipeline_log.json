@@ -1,5 +1,18 @@
 [
   {
+    "run_id": "run_20270101_184144_d61de1",
+    "started_at": "2027-01-01T18:41:45.452296+00:00",
+    "source_used": "nse_official_file",
+    "rows_fetched": 100,
+    "rows_valid": 100,
+    "rows_stored": 100,
+    "validation_passed": true,
+    "fallback_used": false,
+    "duration_seconds": 0.79,
+    "status": "success",
+    "error_message": ""
+  },
+  {
     "run_id": "run_20270101_100251_af78b3",
     "started_at": "2027-01-01T10:02:52.785500+00:00",
     "source_used": "nse_official_file",
@@ -373,19 +386,6 @@
     "validation_passed": true,
     "fallback_used": false,
     "duration_seconds": 0.76,
-    "status": "success",
-    "error_message": ""
-  },
-  {
-    "run_id": "run_20261221_092640_6d59c3",
-    "started_at": "2026-12-21T09:26:41.004122+00:00",
-    "source_used": "nse_official_file",
-    "rows_fetched": 14,
-    "rows_valid": 14,
-    "rows_stored": 14,
-    "validation_passed": true,
-    "fallback_used": false,
-    "duration_seconds": 0.68,
     "status": "success",
     "error_message": ""
   }
